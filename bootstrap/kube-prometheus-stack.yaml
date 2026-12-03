@@ -16,7 +16,7 @@ spec:
         valueFiles:
           - $values/values/kube-prometheus-stack.yaml
     - repoURL: https://github.com/Saachanmh/flashticket-gitops.git
-      targetRevision: main
+      targetRevision: master
       ref: values
   destination:
     server: https://kubernetes.default.svc

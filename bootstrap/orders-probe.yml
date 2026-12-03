@@ -7,10 +7,10 @@ spec:
   project: default
   source:
     repoURL: https://github.com/Saachanmh/flashticket-gitops.git
-    targetRevision: main
+    targetRevision: master
     path: apps/orders-probe
   destination:
-    server: https://kubernetes.default.svc/
+    server: https://kubernetes.default.svc
     namespace: flashticket
   syncPolicy:
     automated:
